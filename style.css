@@ -1,0 +1,123 @@
+/* @import url('https://googleapis.com'); */
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap");
+
+:root {
+  --basic-green: rgba(104, 183, 56, 1);
+  --basic-white: rgba(255, 255, 255, 1);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.heroBlock {
+  background-image: url(./media/index-background-desktop.png);
+  height: 696px;
+  background-repeat: no-repeat;
+  background-position: right;
+  width: 1330px;
+  position: absolute;
+  /* justify-content: space-between; */
+  /* margin-left: auto;
+  margin-right: auto;
+  justify-content: center;
+  align-items: center; */
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    width: 1000px;
+    height: 59px;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 53px;
+    font-family: "Oswald", sans-serif;
+
+    img {
+      cursor: pointer;
+    }
+
+    div {
+      color: rgba(255, 255, 255, 1);
+
+      span {
+        margin-right: 35.5px;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+
+      > span:last-of-type {
+        margin-right: 0px;
+      }
+
+      > span:first-of-type {
+        text-decoration: underline;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 8px;
+      }
+    }
+    /* flex-wrap: wrap; */
+  }
+
+  .heroBlockInner {
+    display: flex;
+    width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 499px;
+    width: 920px;
+    margin-top: 32px;
+
+    div {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+      span {
+        display: flex;
+        margin-bottom: 40px;
+      }
+      > span:first-of-type {
+        width: 415px;
+        height: 120px;
+        font-family: "Oswald", sans-serif;
+        font-weight: 400;
+        font-size: 60px;
+        line-height: 60px;
+        letter-spacing: 0%;
+      }
+
+      > span:nth-of-type(2) {
+        font-family: "Oswald", sans-serif;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 20px;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+      }
+
+      button {
+        width: 300px;
+        height: 54px;
+        background-color: var(--basic-green);
+        text-transform: uppercase;
+        border: 0;
+        color: var(--basic-white);
+        font-family: "Oswald", sans-serif;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 0px;
+        letter-spacing: 0%;
+        cursor: pointer;
+      }
+    }
+  }
+}
