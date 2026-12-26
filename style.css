@@ -5,6 +5,7 @@
   --basic-green: rgba(104, 183, 56, 1);
   --basic-white: rgba(255, 255, 255, 1);
   --basic-grey: #f2f2f2;
+  --special-dark-grey: #444444;
 }
 
 * {
@@ -16,6 +17,10 @@
   width: 1440px;
   margin-left: auto;
   margin-right: auto;
+} */
+
+/* body {
+  position: relative;
 } */
 
 .catBackground {
@@ -72,7 +77,7 @@ header {
   /* background-repeat: no-repeat;
   background-position: right; */
   width: 1440px;
-    margin-left: auto;
+  margin-left: auto;
   margin-right: auto;
 
   /* position: absolute; */
@@ -191,5 +196,325 @@ header {
   justify-content: space-between;
   margin-left: auto;
   margin-right: auto;
-  margin-top: 82px;
+}
+
+.howItWorks {
+  display: flex;
+  flex-direction: column;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 71px;
+  width: 1330px;
+
+  > span {
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 60px;
+    letter-spacing: 0%;
+    margin-bottom: 72px;
+  }
+
+  > div {
+    display: flex;
+    justify-content: space-between;
+
+    > div {
+      width: 250px;
+      height: 280px;
+      z-index: 1;
+      position: relative;
+
+      > p {
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: var(--special-dark-grey);
+        margin-top: 31px;
+      }
+
+      > span {
+        font-family: "Oswald", sans-serif;
+        font-weight: 400;
+        font-size: 280px;
+        line-height: 280px;
+        letter-spacing: 0%;
+        color: var(--basic-grey);
+        z-index: -1;
+        position: absolute;
+        top: 0;
+        right: 0;
+        pointer-events: none;
+        /* margin-bottom: 40px; */
+      }
+    }
+  }
+
+  .greenBlock {
+    width: 80px;
+    height: 80px;
+    background-color: var(--basic-green);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.aliveExample {
+  width: 1440px;
+  height: 606px;
+  background: linear-gradient(to bottom, white 20%, var(--basic-grey) 20%);
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 69px;
+
+  fieldset:first-of-type {
+    margin-right: 42px;
+  }
+
+  fieldset {
+    width: 162px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+    span {
+      text-transform: uppercase;
+      color: #000000;
+      font-family: "Oswald", sans-serif;
+      font-weight: 400;
+      font-size: 30px;
+      line-height: 37px;
+      letter-spacing: 0%;
+    }
+
+    legend {
+      /* position: absolute;
+      bottom: 0; */
+      color: var(--special-dark-grey);
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 14px;
+      letter-spacing: 0%;
+      text-align: center;
+    }
+  }
+
+  > div {
+    display: flex;
+    width: 1330px;
+    > div {
+      margin-left: auto;
+      margin-right: auto;
+
+      > span {
+        font-family: "Oswald", sans-serif;
+        font-weight: 400;
+        font-size: 60px;
+        line-height: 60px;
+        letter-spacing: 0%;
+      }
+
+      > div {
+        > p {
+          width: 436px;
+          height: 96px;
+          color: var(--special-dark-grey);
+          font-family: Arial, Helvetica, sans-serif;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 24px;
+          letter-spacing: 0%;
+          margin-top: 146px;
+          margin-bottom: 69px;
+        }
+
+        .aliveExampleCosts {
+          color: #000000;
+          font-family: "Oswald", sans-serif;
+          font-weight: 400;
+          font-size: 20px;
+          line-height: 20px;
+          letter-spacing: 0%;
+          gap: 63px;
+          margin-top: 55px;
+          text-transform: uppercase;
+        }
+
+        > div {
+          display: flex;
+        }
+      }
+
+      .beforeAfterCat {
+        margin-top: -70px;
+      }
+
+      /* .greyRectangle {
+        position: absolute;
+        z-index: -1;
+        margin-left: 100px;
+      } */
+
+      .aliveExampleBeforeAfter {
+        display: flex;
+        margin-top: -80px;
+        margin-left: 65px;
+
+        span {
+          font-family: "Oswald", sans-serif;
+          font-weight: 400;
+          font-size: 20px;
+          line-height: 100%;
+          letter-spacing: 0%;
+          text-transform: uppercase;
+          text-decoration: underline dotted;
+          text-underline-offset: 8px;
+          text-decoration-inset: 1px;
+          text-decoration-color: grey;
+        }
+
+        > div {
+          position: relative;
+          display: flex;
+          align-items: center;
+          /* justify-content: space-between;
+          width: 584px; */
+          margin-left: 24px;
+          margin-right: 24px;
+
+          > hr {
+            width: 428px;
+            /* border: 6px solid #dcdcdc; */
+            border: none;
+            height: 6px;
+            background-color: #dcdcdc;
+            border-radius: 6px;
+          }
+
+          .circle {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background-color: #ffffff;
+            box-shadow: 0px 1px 3px 0 rgba(0, 0, 0, 0.16);
+            border: 1px solid #cdcdcd;
+            position: absolute;
+            margin-left: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+
+            .circleInCircle {
+              width: 8px;
+              height: 8px;
+              background-color: var(--basic-green);
+              border-radius: 50%;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.map {
+  width: 1440px;
+  height: 400px;
+  background-image: url(./media/map.png);
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+
+  div {
+    display: flex;
+    align-items: center;
+    margin-left: 26px;
+
+    > img {
+      margin-bottom: 40px;
+    }
+
+    > div {
+      background-color: #ffffff;
+      width: 570px;
+      height: 201px;
+      margin-right: 288px;
+
+      > div {
+        margin-left: 76px;
+        margin-top: 20px;
+        background-color: transparent;
+
+        > .mapInvite {
+          text-transform: uppercase;
+          font-family: "Oswald", sans-serif;
+          width: 163px;
+          height: 83.42px;
+          font-size: 20px;
+          line-height: 21px;
+          /* word-spacing: 4px; */
+          letter-spacing: 0%;
+        }
+
+        > div {
+          width: 405px;
+          height: 87.42px;
+          display: flex;
+          flex-direction: column;
+          gap: 19.11px;
+          margin-top: 0px;
+
+          span {
+            color: var(--special-dark-grey);
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 20px;
+            letter-spacing: 0%;
+            width: 155px;
+          }
+        }
+      }
+    }
+  }
+}
+
+footer {
+  margin-right: auto;
+  margin-left: auto;
+  width: 1440px;
+  height: 149px;
+  background-color: #f2f2f2;
+  display: flex;
+  align-items: center;
+
+  > div {
+    width: 1330px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+
+    > img {
+      cursor: pointer;
+    }
+
+    > div {
+      > img {
+        margin-right: 21.5px;
+        cursor: pointer;
+      }
+      > img:last-child {
+        margin-right: 0px;
+      }
+    }
+  }
 }
